@@ -1,0 +1,71 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+*_token*
+*secret*
+*password*
+
+# Local databases and runtime state
+*.db
+*.sqlite
+*.sqlite3
+*.wal
+*.shm
+*.jsonl
+*.log
+audit/
+logs/
+results_pending/
+shared_work/
+work/
+runtime/
+data/private/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local machine configuration and exports
+local_config.*
+*_local.*
+*.bak
+*.backup
+*.dump
+*.sql
+*.zip
+*.7z
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
